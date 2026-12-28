@@ -1,6 +1,6 @@
 ## Web API Application
 
-This repository is a sample ASP.NET Core Web API (.NET 8) project.
+This repository is a sample ASP.NET Core Web API (.NET 10) project.
 
 
 ## Avaliable endpoints
@@ -70,8 +70,8 @@ Content-Type: application/json
 
 
 ## Tech Stack
-  -	ASP.NET Core Web API -v8
-  - Entity Framework Core -v8
+  -	ASP.NET Core Web API -v10
+  - Entity Framework Core -v10
   - TDD (Test-Driven Development)
   - DDD (Domain-Driven Design)
   - Clean Architecture
